@@ -1,0 +1,171 @@
+{
+  "versions": [
+    "3.12.14",
+    "2.3.5",
+    "1.18.1"
+  ],
+  "assumptions": "Synthetic rates, G=10 nM, 0 to 20 pN per receptor. Baseline equilibrium at zero force, before the reporter. No new MD or experimental records.",
+  "hold_max_abs_error_nM": 7.098321930243401e-12,
+  "full_area_max_abs_error_nM_s": 1.5404566511278972e-11,
+  "numerical_checks": {
+    "hold": 226,
+    "area": 66,
+    "target_rows": 27
+  },
+  "local_sensitivity_10pN_10_and_30s_log_parameters": [
+    {
+      "folded_start": true,
+      "J_nM": [
+        [
+          0.5595929654100829,
+          1.9327656309908734
+        ],
+        [
+          1.9063753046166807,
+          6.584387037666949
+        ]
+      ],
+      "svd_nM": [
+        7.144028746801409,
+        1.0038060352488417e-10
+      ]
+    },
+    {
+      "folded_start": false,
+      "J_nM": [
+        [
+          0.5548783762854281,
+          1.92963361151377
+        ],
+        [
+          1.8895863929113685,
+          6.579128824713009
+        ]
+      ],
+      "svd_nM": [
+        7.133501828271399,
+        0.0006177756892276997
+      ]
+    }
+  ],
+  "specific_pulse_optimum": {
+    "a": 9.51242329820063,
+    "b": 2.1690942218545124,
+    "K_nM_s": -21.521736052565537,
+    "s_opt": 0.24850358813546866,
+    "D_nM_s": -32.69294196629995,
+    "max_formula_error_nM_s": 4.973799150320701e-14,
+    "T_1nM_10pN_s": 27.37483379675377
+  },
+  "third_probe_prediction_max_error_nM_s": 4.334310688136611e-13,
+  "contour_validation": {
+    "rows": 1089,
+    "finite_rows": 657,
+    "max_error_nM": 3.3506974972397074e-11
+  },
+  "historical_input_files_hash_matched": 21,
+  "reviewed_pdfs": {
+    "main.pdf": "6145d108a55642a19fd769c0915639d85653e3a446e7e48331b434b35b22b907",
+    "supplement.pdf": "212e9b8e872538ad8aed9f8c769288e4b7efac7954e746c25a0ad948d2f01da4",
+    "supplement_ii.pdf": "534ed599d13926a58e429096c07b38e550e9646a1184cba6e8ce2ec0374f66f8",
+    "Communications_Physics_20261215/exports/GPR126_Communications_Physics.pdf": "dc85123d5324758a637e9a5b3a5fb8426f0a7b68d276bce8a6d6f87c9ef82738",
+    "Communications_Physics_20261215/exports/GPR126_Supplementary_Information.pdf": "ba8dafe2658fddd1e97e26bbaf011bc0d0b74b89cde1e86c1a7fe04761826b5f"
+  },
+  "pdf_hashes_recorded": 5,
+  "comparison_with_prior_data": {
+    "Newton_points": 1818,
+    "Newton_max_abs_error_nM": 8.975218790396866e-09,
+    "CP_S6_points": 1515,
+    "CP_S6_max_abs_error_nM": 4.985345469776803e-12
+  },
+  "pulse_peak_area80_tail_total": [
+    [
+      "LH",
+      3.70691385874,
+      53.7392063785324,
+      54.98496266105204,
+      108.72416903958444
+    ],
+    [
+      "HL",
+      3.69082217685,
+      120.72178597475849,
+      7.063182580887997,
+      127.78496855564649
+    ]
+  ],
+  "structure_from_summaries": {
+    "n_pairs": 12,
+    "medians": [
+      0.24220000000000005,
+      0.1763
+    ],
+    "min_max_B_minus_A_nm": [
+      0.011999999999999567,
+      0.09800000000000009
+    ],
+    "minimum_long_A_minus_short_B": [
+      2.7579999999999996,
+      0.07250000000000001,
+      0.0746
+    ],
+    "network_percent_ranges": {
+      "fractional_drop_compliance": [
+        0.0135067540232,
+        0.161502034292
+      ],
+      "fractional_drop_local_variance": [
+        11.719050148000001,
+        24.5752358694
+      ]
+    }
+  },
+  "energy_from_summaries": {
+    "peak_gradients_kBT_per_nm": [
+      38.27889138060025,
+      32.812347570404675,
+      25.97212539611718
+    ],
+    "paired_interval_mean_sd_kBT_per_nm": [
+      21.24790396475464,
+      0.3748731402245589
+    ],
+    "pmf_rise_0.5_10.5_kJ_per_mol": 213.39065094339622,
+    "residual_2nm_pm": 56.928045530048486,
+    "flagged_adjacent_pairs": 9,
+    "median_peak_force_pN": 336.55150000000003,
+    "conditioning_table": {
+      "force_pN": 38.5306301083,
+      "short": 0.195939698169,
+      "middle": 0.608120603662,
+      "long": 0.195939698169,
+      "half_enrichment": 2.11270443226
+    }
+  },
+  "tilt_bounds_linear_programming": [
+    {
+      "right_nm": 10.5,
+      "force_pN": 38.53063010829918,
+      "short": 0.19593969816886667,
+      "middle": 0.608120603662266,
+      "long": 0.19593969816886728,
+      "cond_slope_per_pN": 0.5121303403854416,
+      "full_slope_bound_per_pN": 0.2540940482518998,
+      "half_bound_per_pN": 0.24240510523747763,
+      "half_enrichment": 2.1127044328696027
+    },
+    {
+      "right_nm": 9.0,
+      "force_pN": 41.69167612389887,
+      "short": 0.004867962419062002,
+      "middle": 0.9902640751618759,
+      "long": 0.004867962419061993,
+      "cond_slope_per_pN": 0.4335440685288016,
+      "full_slope_bound_per_pN": 0.05401124834870463,
+      "half_bound_per_pN": 0.05098744723624118,
+      "half_enrichment": 8.502956943893524
+    }
+  ],
+  "intervals_checked": 11,
+  "historical_source_checks": "completed from delivered summaries, not raw dynamics"
+}

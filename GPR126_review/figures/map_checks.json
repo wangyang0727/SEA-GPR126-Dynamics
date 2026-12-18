@@ -1,0 +1,19 @@
+{
+  "size_mm": [
+    183.0,
+    156.0
+  ],
+  "table_rows": 32562,
+  "unique_model_fields": 7,
+  "concentration_range_nM": {
+    "min": 0.0,
+    "max": 9.94936805581
+  },
+  "monotone_color_luminance": true,
+  "monotone_force_and_time_on_grid": true,
+  "raster_images": 7,
+  "svg_live_text": true,
+  "threshold_reference_nM": 1,
+  "tolerance_30s_nM": 5e-09,
+  "sha256_map_data": "f4ae7b329da1a423987651a80b66206c1fa54838a4e4a5c1bcc44c24c2a8f642"
+}
