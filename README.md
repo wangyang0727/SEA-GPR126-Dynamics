@@ -1,6 +1,22 @@
 # SEA-GPR126-Dynamics
 Calculate the effect of the folding and unfolding of SEA domain of GPR126
 
+## R1 response and pulse checks · 21 December 2026
+
+[Download the complete R1 ZIP](https://github.com/wangyang0727/SEA-GPR126-Dynamics/raw/main/GPR126_R1_review_checks.zip) · [SHA-256](SHA256SUMS) · [Browse the 32 files](GPR126_R1_review_2026-12-21/) · [中文审阅报告](GPR126_R1_review_2026-12-21/output/pdf/GPR126_R1_review_ZH.pdf) · [推导与复算说明](GPR126_R1_review_2026-12-21/复算说明.md)
+
+How does the size of a cAMP response affect the ability to estimate a molecular relaxation time? The [R1 analysis](GPR126_R1_review_2026-12-21/verify.py) compares an illustrative Bell model with an upper bound derived from a tabulated SEA extension profile. It separates the probability of detecting a pulse contrast from the probability of estimating a relaxation time within 20% of its input value. The [noise curves](GPR126_R1_review_2026-12-21/results/03_noise_curves.csv) include a zero-signal control. The molecular rates and area noise are model assumptions.
+
+From a clone, enter `GPR126_R1_review_2026-12-21`. If you downloaded the ZIP, start in the extracted directory containing `verify.py`. In a clean Python 3.12 environment, run
+
+```sh
+python -B check_files.py
+python -m pip install -r requirements.txt
+python -B verify.py
+```
+
+The [input manifest](GPR126_R1_review_2026-12-21/inputs/manifest.csv) records six source tables. The [run guide](GPR126_R1_review_2026-12-21/README.md) describes all 16 result files and the optional PDF build. The ZIP and browsable files preserve the original review snapshot, including the publication-status note written before this upload.
+
 ## Reproducibility package · 18 December 2026
 
 [Download the complete ZIP](GPR126_review_2026-12-18.zip) · [SHA-256](SHA256SUMS) · [中文复算说明](GPR126_review/README.md) · [Review PDF in Chinese](GPR126_review/output/pdf/GPR126_两版审阅与七图取舍.pdf)

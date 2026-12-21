@@ -1,0 +1,22 @@
+{
+  "source_sha256_checked": 6,
+  "reference_hold_nodes": 201,
+  "max_30s_vs_R1_nM": 4.93138863078002e-12,
+  "max_hold_vs_DOP853_nM": 1.7763568394002505e-15,
+  "max_full_area_vs_formula_nM_s": 1.0338396805309458e-12,
+  "exact_seed_R1_MC_rows": 64,
+  "max_abs_probability_MC_vs_integral": 0.0027121441572300897,
+  "N": 200000,
+  "seed": 20261218,
+  "force_pairs_verified": 3240,
+  "K_pN_nm": 4.280011899921117,
+  "z80": 2.801581787013699,
+  "J_over_sd_for_80pct_power": 5.603163574027398,
+  "null_valid": 0.16666666666666669,
+  "null_hit_15s": 0.028994207727058085,
+  "design_rows": 27,
+  "max_abs_design_vs_R1_in_reported_units": 4.89421836391557e-11,
+  "support_and_profile_cases": 10,
+  "max_dose_example_area_error": 5.10702591327572e-15,
+  "max_LP_error": 1.0071804501521342e-14
+}
