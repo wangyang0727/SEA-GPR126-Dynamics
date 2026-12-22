@@ -1,0 +1,38 @@
+{
+  "input_files": 21,
+  "networks": {
+    "isolated_KKT": 3,
+    "extended_KKT": 42,
+    "largest_abs_discrepancy": 4.888867088936877e-13,
+    "max_extended_fraction": 0.0149724599779
+  },
+  "monotone_fit_linear_program": {
+    "Q": 0.15135,
+    "fb": 0.149,
+    "fa": 0.0325
+  },
+  "gradients": {
+    "stencil_discrepancy_per_nm": 4.944489262470597e-11,
+    "secant_sd_discrepancy_per_nm": 4.4125814113726847e-13,
+    "metad_max_rounding_discrepancy_kJmol": 0.0010000000000065512
+  },
+  "window_checks": {
+    "projected_centres": 102,
+    "max_moment_error_nm": 3.106670476427098e-11,
+    "biased_distribution_pairs": 101,
+    "max_divergence_identity_error": 6.217248937900877e-14,
+    "minimum_slack_projected_distributions": 0.15796098193677954,
+    "observed_adjacent_pairs": 113,
+    "observed_flags": 9,
+    "maximum_excess_discrepancy": 4.966471678358175e-12
+  },
+  "matched_slope_linear_program": {
+    "forces_tested": 9,
+    "max_abs_difference_per_pN": 4.469081354985249e-16
+  },
+  "pulse_integration": {
+    "direct_integration_protocols": 18,
+    "max_area_discrepancy_nM_s": 5.258016244624741e-13,
+    "max_time_discrepancy_s": 1.0729195309977513e-12
+  }
+}

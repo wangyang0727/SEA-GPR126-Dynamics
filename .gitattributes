@@ -1,3 +1,5 @@
+# Byte-exact reference inputs and numerical outputs on Windows and Unix.
+* -text
 GPR126_review/** -text
 *.zip binary
 SHA256SUMS text eol=lf

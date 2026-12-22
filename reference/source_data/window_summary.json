@@ -1,0 +1,43 @@
+{
+  "scope": "Nominal common K=1000 kJ/(mol nm^2), T=310 K. Descriptive checks on supplied moments.",
+  "profile_comparison": {
+    "centres": 102,
+    "min_nm": 0.8,
+    "max_nm": 10.2,
+    "median_abs_pm": 2.3766636942701425,
+    "peak_nm": 2.0,
+    "peak_pm": 56.928045530048266,
+    "linear_here_pm": 58.06438129517488,
+    "pchip_here_pm": 57.32484087307665,
+    "largest_integrated_abs_kJ_mol": 10.776279099041517,
+    "terminal_integrated_kJ_mol": 7.198932180436373,
+    "max_quadrature_error_kJ_mol": 0.930946860660157
+  },
+  "pair_screen": {
+    "edges": 113,
+    "flags": 9,
+    "robust_to_rounding": 9,
+    "by_spacing": {
+      "0.05": {
+        "n": 14,
+        "flagged": 9
+      },
+      "0.1": {
+        "n": 99,
+        "flagged": 0
+      }
+    },
+    "largest_excess": [
+      2.05,
+      2.1,
+      0.7081021526795521
+    ],
+    "flags_sd_inflation": {
+      "105": 8,
+      "110": 7,
+      "120": 2,
+      "130": 0
+    },
+    "maximum_overlap_difference": 0.0009592472881724268
+  }
+}

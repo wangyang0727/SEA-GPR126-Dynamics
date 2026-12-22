@@ -1,46 +1,56 @@
 # SEA-GPR126-Dynamics
-Calculate the effect of the folding and unfolding of SEA domain of GPR126
 
-## R1 response and pulse checks · 21 December 2026
+**Equilibrium limits and kinetic tuning of force sensing in a model of GPR126**  
+Yang Wang and Yanwei Wang · Research software 1.0.0 · 22 December 2026
 
-[Download the complete R1 ZIP](https://github.com/wangyang0727/SEA-GPR126-Dynamics/raw/main/GPR126_R1_review_checks.zip) · [SHA-256](SHA256SUMS) · [Browse the 32 files](GPR126_R1_review_2026-12-21/) · [中文审阅报告](GPR126_R1_review_2026-12-21/output/pdf/GPR126_R1_review_ZH.pdf) · [推导与复算说明](GPR126_R1_review_2026-12-21/复算说明.md)
+At a fixed receptor tension, how long must a pulse last to raise cAMP by 1 nM? This package connects the archived SEA structures and extension profile to equilibrium bounds, then evaluates how changes in force-dependent switching alter the response window. The R1 prediction at 10 pN shifts from **18.59 to 10.29 s** when both model rates change from half to double speed at fixed equilibrium. The 1 nM contour is a comparison level. The analysis supplies no experimental detection limit.
 
-How does the size of a cAMP response affect the ability to estimate a molecular relaxation time? The [R1 analysis](GPR126_R1_review_2026-12-21/verify.py) compares an illustrative Bell model with an upper bound derived from a tabulated SEA extension profile. It separates the probability of detecting a pulse contrast from the probability of estimating a relaxation time within 20% of its input value. The [noise curves](GPR126_R1_review_2026-12-21/results/03_noise_curves.csv) include a zero-signal control. The molecular rates and area noise are model assumptions.
+[Download the self-contained ZIP](https://github.com/wangyang0727/SEA-GPR126-Dynamics/raw/main/SEA-GPR126-Dynamics-1.0.0.zip) · [Archive checksums](https://github.com/wangyang0727/SEA-GPR126-Dynamics/blob/main/SHA256SUMS) · [Figure index](docs/figure_index.csv) · [Citation](CITATION.cff) · [MIT software licence](LICENSE)
 
-From a clone, enter `GPR126_R1_review_2026-12-21`. If you downloaded the ZIP, start in the extracted directory containing `verify.py`. In a clean Python 3.12 environment, run
+## Reproduce the paper
+
+Unzip the software or clone the repository. Open a terminal in the directory containing `reproduce.py`. Install 64-bit CPython 3.12 and create a clean environment.
 
 ```sh
-python -B check_files.py
+python -m venv .venv
+```
+
+Activate it with `.venv\Scripts\Activate.ps1` in PowerShell or `. .venv/bin/activate` in a POSIX shell. To avoid activation on Windows, substitute `.venv\Scripts\python.exe` for `python` in the next commands.
+
+```sh
+python -B reproduce.py integrity
 python -m pip install -r requirements.txt
-python -B verify.py
+python -m pip check
+python -B reproduce.py demo
+python -B reproduce.py paper
 ```
 
-The [input manifest](GPR126_R1_review_2026-12-21/inputs/manifest.csv) records six source tables. The [run guide](GPR126_R1_review_2026-12-21/README.md) describes all 16 result files and the optional PDF build. The ZIP and browsable files preserve the original review snapshot, including the publication-status note written before this upload.
+The demo verifies 21 inputs and prints [six predictions](examples/expected.csv) for the [bundled protocol](examples/protocol.json). At 10 pN and 30 s the Bell example yields **2.425534 nM**. Under the shared-geometry constraint and fixed baseline, the corresponding upper bound is **0.045402 nM**. These two values refer to different model assumptions.
 
-## Reproducibility package · 18 December 2026
+The paper run writes 7 main and 9 supplementary figures in PDF and SVG to `runs/paper/figures/`, previews to `runs/paper/checks/qa/`, results to `runs/paper/source_data/` and two table bodies to `runs/paper/sections/`. Inspect `runs/paper/run_summary.json` for versions and comparison counts. A successful run checks all 86 recalculated result files and both table bodies. Each run needs a fresh output directory. For example, repeat with `python -B reproduce.py paper --out runs/second`.
 
-[Download the complete ZIP](GPR126_review_2026-12-18.zip) · [SHA-256](SHA256SUMS) · [中文复算说明](GPR126_review/README.md) · [Review PDF in Chinese](GPR126_review/output/pdf/GPR126_两版审阅与七图取舍.pdf)
+The reference environment is Windows 11 x86-64 with Python 3.12.14, a Ryzen 7 5800H and 16 GB RAM. Plan for about a minute to install packages on a fast connection, seconds for the demo and a few minutes for a full run. The analysis runs offline on a CPU after installation. It needs no GPU, LaTeX, network account or external simulation engine.
 
-How do SEA unfolding and refolding kinetics change the force and duration required to elicit a given cAMP response? The [kinetics code](GPR126_review/audit_kinetics.py) compares changes in the rate ratio, the rate sum and a continuous piecewise Bell law. The [response windows](GPR126_review/results/windows.csv) use a 1 nM increase above zero-force equilibrium as a reference, with checks at 0.5 and 2 nM. The [pulse-order calculations](GPR126_review/results/pulse_order.csv) test whether reversing the same two loads changes the response.
+## Choose a calculation
 
-![Predicted incremental cAMP across force and duration](GPR126_review/figures/windows.png)
+| Command after `python -B reproduce.py` | Output |
+| --- | --- |
+| `integrity` | Check the [distribution hashes](MANIFEST.sha256) with the Python standard library |
+| `demo` | Recalculate the six reference values in a temporary directory |
+| `numbers` | Reproduce the R1 numbers and two tables without rendering |
+| `paper` | Reproduce R1 with the redrawn figures |
+| `paper --original-art` | Repeat the calculations with the four archived R1 rendering modules |
+| `extension` | Run the separate [21 December numerical checks](independent/README.md) |
+| `all` | Run the paper and the additional checks in separate output directories |
 
-### Reproduce the numerical results
+## Read and reuse
 
-Use the extracted ZIP or clone this repository. From either directory containing `GPR126_review`, run the following commands in a clean Python 3.12 environment.
+- [Reproduction guide](docs/reproduction.md) covers dependencies, timing, comparison rules, tests and new analyses. [Module guide](analysis/README.md) lists each calculation.
+- [Figure guide](docs/figures.md) describes what each panel group tests. [Data guide](reference/source_data/README.md) links panels to the archived tables. [Input provenance](analysis/inputs/ATTRIBUTION.md) identifies structures, MD summaries and a digitized axon trace.
+- [Citation and data use](docs/data-and-citation.md) distinguishes the software licence from rights in the inputs. [Changelog](CHANGELOG.md) describes version 1.0.0. Report reproducibility problems through [GitHub Issues](https://github.com/wangyang0727/SEA-GPR126-Dynamics/issues).
 
-```sh
-cd GPR126_review
-python -B verify_archive.py
-python -m pip install numpy==2.3.5 scipy==1.18.1
-python -B audit_kinetics.py --output recheck --project snapshot
-python -B compare_runs.py results recheck
-```
+The 0–20 pN range applies to a model of one receptor. The simulation summaries have their own loading conditions. Reanalysis starts from the archived inputs. Repeating the atomistic sampling would also require full trajectories, run binaries and the complete production topology with its glycosidic linkage. Force-dependent rates, gain and noise in the worked examples remain hypotheses.
 
-The integrity check covers 57 files plus a separate manifest. The comparison checks eight CSV tables and the numerical fields in `checks.json` with absolute and relative tolerances of 1e-8. To regenerate figures and the review PDF, see the [full instructions](GPR126_review/README.md) and [dependencies](GPR126_review/requirements.txt).
+## Earlier review packages
 
-### Scope and provenance
-
-The 0–20 pN range describes model tension on one receptor. The rates are design scenarios, and the concentration threshold is a comparison convention. The included [structural and simulation inputs](GPR126_review/snapshot/Communications_Physics_20261215/analysis/inputs/ATTRIBUTION.md) support reanalysis of delivered summaries. Replaying atomistic trajectories would require additional production files. Third-party inputs retain their original attribution and licensing terms.
-
-The ZIP preserves the original internal review snapshot byte for byte. Its internal publication-status note describes the time of packaging. The same 58 files are available here for browsing.
+The original [two-pulse review](https://github.com/wangyang0727/SEA-GPR126-Dynamics/tree/37317d57db19bfc1310a478aea3c124cf8eb27fd/GPR126_review) and [21 December checks](https://github.com/wangyang0727/SEA-GPR126-Dynamics/tree/37317d57db19bfc1310a478aea3c124cf8eb27fd/GPR126_R1_review_2026-12-21) remain available at their previous paths, including the [Chinese review](https://github.com/wangyang0727/SEA-GPR126-Dynamics/blob/37317d57db19bfc1310a478aea3c124cf8eb27fd/GPR126_R1_review_2026-12-21/output/pdf/GPR126_R1_review_ZH.pdf). Their working files are omitted from the standalone software ZIP.

@@ -1,0 +1,7 @@
+quantity,expected,unit,reference_table,column,selection
+bell_30s_nM,2.42553378536,nM,joint_10_fixed_baseline_window.csv,Bell_endpoint_30s_nM,force_pN=10
+fixed_baseline_upper_30s_nM,0.045401512516,nM,joint_10_fixed_baseline_window.csv,bound_endpoint_30s_nM,force_pN=10
+wait_at_half_speed_s,18.5891733439,s,F1_F5_F6_thresholds.csv,time_at10_s,speed=0.5 and target_nM=1
+wait_at_double_speed_s,10.291155248,s,F1_F5_F6_thresholds.csv,time_at10_s,speed=2 and target_nM=1
+D0_nM_s,-19.0607995161,nM s,joint_07_full_area.csv,order_contrast_nM_s,Bell and duration_s=0
+J15_nM_s,29.4498249726,nM s,joint_07_full_area.csv,J_nM_s,Bell and duration_s=15

@@ -1,0 +1,5 @@
+# Tested on CPython 3.12.14, 64 bit. The scientific calculation is offline.
+numpy==2.3.5
+scipy==1.18.1
+pandas==3.0.1
+matplotlib==3.10.9

@@ -1,0 +1,17 @@
+figure,file_stem,renderer,function,calculation_modules,primary_result_files,direct_inputs
+1,Fig1_window,response_figures.py,fig1,design.py,F1_F6_windows.csv|F1_F5_F6_thresholds.csv,
+2,Fig2_structure,main_figures.py,fig2,structure.py|context.py,F2_ectodomain_trace.csv|F2_ca_coordinates.csv|F2_contact_atoms.csv|F2_perturbation.csv|F2_pair_means.csv|F2_cross_band.csv|S2_deletion_bounds.csv,6V55.pdb|loop_model_01_capped.pdb|07_structure_p1ab.csv
+3,Fig3_mechanics,main_figures.py,fig3,landscape.py|window_consistency.py|joint_tests.py,F3_profile.csv|F3_paired_secants.csv|S4_restrained_means.csv|S4_moment_check.csv|joint_15_density.csv,01_pmf_1d.csv|02_pmf_bootstrap_200.csv|04_window_table.csv
+4,Fig4_conditioning,main_figures.py,fig4,landscape.py|joint_tests.py,F4_tilt.csv|F4_midpoint_density.csv|F4_spacing.csv|S5_occupancy_bound.csv|landscape_summary.json|joint_01_local.csv|joint_10_fixed_baseline_window.csv,01_pmf_1d.csv
+5,Fig5_rate_design,response_figures.py,fig5,design.py,F5_F6_curves.csv|F5_kinetic_slices.csv|F5_F6_time_contours.csv|F1_F5_F6_thresholds.csv,
+6,Fig6_piecewise,response_figures.py,fig6,design.py,F5_F6_curves.csv|F1_F6_windows.csv|F5_F6_time_contours.csv|F1_F5_F6_thresholds.csv,
+7,Fig7_order,main_figures.py,fig7,kinetics.py|joint_tests.py,F7_rate_clocks.csv|F7_traces.csv|F7_force_contrasts.csv|signaling_summary.json|F7_duration_probe.csv|joint_07_full_area.csv|joint_09_noise.csv,
+S1,FigS1_network,supp_figures.py,figS1,structure.py|context.py,F2_anchor_interface.csv|F2_cross_strand_response.csv|F2_elastic_sensitivity.csv|S1_geometry_control.csv,6V55.pdb|loop_model_01_capped.pdb|loop_model_02_capped.pdb|loop_model_03_capped.pdb|loop_model_04_capped.pdb|loop_model_05_capped.pdb
+S2,FigS2_ordering,supp_figures.py,figS2,structure.py|context.py,F2_pair_means.csv|F2_cross_band.csv|S2_relative_changes.csv,07_structure_p1ab.csv
+S3,FigS3_support,supp_figures.py,figS3,landscape.py,F3_profile.csv|F3_paired_secants.csv|S3_block_differences.csv,01_pmf_1d.csv|02_pmf_bootstrap_200.csv|03_pmf_blocks.csv|05_overlap_adjacent.csv|09_q_profiles.csv|11b_smd_per_trajectory.csv|12_three_batch_verdict.csv|smd_median_force_extension.csv
+S4,FigS4_windows,supp_figures.py,figS4,window_consistency.py,S4_restrained_means.csv|S4_moment_check.csv,01_pmf_1d.csv|04_window_table.csv|05_overlap_adjacent.csv
+S5,FigS5_bound,supp_figures.py,figS5,landscape.py,F4_tilt.csv|landscape_summary.json|S5_support_controls.csv|S5_tilt_sensitivity.csv,01_pmf_1d.csv
+S6,FigS6_Bell,supp_figures.py,figS6,kinetics.py,S6_bell_controls.csv|S6_hold_maps.csv,
+S7,FigS7_spatial,supp_figures.py,figS7,kinetics.py,S7_diffusion.csv|S7_histories.csv,drg_digitized_2s.csv|history_metrics.csv
+S8,FigS8_compatibility,response_figures.py,s8,joint_tests.py|smooth_control.py,joint_14_translated_states.csv|joint_14_translated_curve.csv|joint_03_profile_sensitivity.csv|joint_04_grid_projection.csv|joint_10_fixed_baseline_window.csv|joint_11_fixed_baseline_sensitivity.csv|S8_smooth_force.csv|S8_smooth_time.csv|S8_smooth_thresholds.csv,01_pmf_1d.csv
+S9,FigS9_stress,response_figures.py,s9,joint_tests.py,joint_09_noise.csv|joint_08_extra_probe.csv|joint_13_saturating_readout.csv,

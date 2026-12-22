@@ -1,0 +1,17 @@
+{
+  "ode_tests": 45,
+  "max_cAMP_error_nM": 5.9472426983120386e-12,
+  "levels": [
+    "ratio",
+    "speed",
+    "eps",
+    "upper",
+    "lower"
+  ],
+  "comparison_rows": 27,
+  "join_pN": 10,
+  "force_limits_pN": [
+    0,
+    20
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "geometry": {
+    "centroid_distance_nm": 1.4191764066997925,
+    "pairs": [
+      [
+        405,
+        503
+      ],
+      [
+        407,
+        501
+      ],
+      [
+        409,
+        498
+      ],
+      [
+        409,
+        499
+      ],
+      [
+        411,
+        496
+      ]
+    ],
+    "n_pair_min_under_030": 4,
+    "n_pair_min_under_031": 5,
+    "n_pair_min_under_040": 6,
+    "min_NO_nm": [
+      0.2838696531861056,
+      0.2910824110110398,
+      0.27516963858681787,
+      0.30218808712455847,
+      0.28683774158921227
+    ],
+    "all_cross_strand_fraction": [
+      0.26842070655579603,
+      0.39403773991676494
+    ],
+    "five_screened_fraction": [
+      0.00018482160304912133,
+      0.0018557727921652202
+    ],
+    "reference_all_cross_strand": 0.3604403029904638,
+    "reference_direct_cross": 0.2543346594850236,
+    "reference_screened": 0.0008274421585424232,
+    "ref": {
+      "model": 1.0,
+      "rc_nm": 1.2,
+      "anchor_size": 3.0,
+      "drop_direct_3x3": 0.0,
+      "n_springs": 1317.0,
+      "zero_modes": 6.0,
+      "reduced_compliance": 0.14480756680454301,
+      "fraction_shared": 0.003894493010219022,
+      "trace_fraction": 0.0008624329411213083,
+      "max_individual_r2": 0.003629211903800915,
+      "energy_terminal_strands": 0.3604403029904638,
+      "screened_energy": 0.0008274421585424232,
+      "energy_cross_at_anchors": 0.2543346594850236,
+      "anchor_fraction": 0.2543346594850236,
+      "max_residual": 1.1601396926463892e-14
+    },
+    "standard_range_R2": [
+      0.0005057988794190888,
+      0.01246505058605706
+    ],
+    "standard_range_trace_loss": [
+      0.0001168983400532054,
+      0.0029491543717474673
+    ],
+    "varied_anchor_range_R2": [
+      1.571265303371461e-05,
+      0.02245984887221514
+    ],
+    "no_direct_range_R2": [
+      0.0005891958569671666,
+      0.014689385413041427
+    ],
+    "max_control": {
+      "i": 401.0,
+      "j": 502.0,
+      "signed_correlation": 0.6094112006225598,
+      "r2": 0.37138201144422983,
+      "selected": 0.0
+    },
+    "five_of_seventeen": {
+      "n": 6188,
+      "min_R2": 7.4355727187330544e-06,
+      "median_R2": 0.011749080511641526,
+      "max_R2": 0.08853036417240555,
+      "n_below": 1574
+    },
+    "stiffness_doubling": {
+      "global_range": [
+        0.00013506754023210953,
+        0.0016150203429249168
+      ],
+      "local_range": [
+        0.11719050148025122,
+        0.24575235869389198
+      ],
+      "reference": {
+        "model": 1.0,
+        "rc_nm": 1.2,
+        "factor": 2.0,
+        "fractional_drop_compliance": 0.0006822302507555183,
+        "fractional_drop_local_variance": 0.16666235192425086,
+        "limit": 0.003894493010219022
+      }
+    },
+    "max_control_outside_anchors": {
+      "i": 403.0,
+      "j": 501.0,
+      "signed_correlation": 0.1720641052488399,
+      "r2": 0.02960605631508385,
+      "selected": 0.0
+    },
+    "control_count": {
+      "all": 120,
+      "outside": 70,
+      "r2_under_1pct": 65
+    }
+  },
+  "contrasts": {
+    "mean_offsets_nm": [
+      0.011999999999999567,
+      0.028500000000000192,
+      0.09800000000000009
+    ],
+    "Q": {
+      "min_gap": 0.08989999999999998,
+      "median_gap": 0.24220000000000005,
+      "max_gap": 0.2997,
+      "ranges_by_preparation": [
+        [
+          0.4799,
+          0.6457
+        ],
+        [
+          0.2404,
+          0.4074
+        ]
+      ],
+      "min_cross": 0.07250000000000001,
+      "max_cross": 0.21200000000000002,
+      "n_cross_positive": 35,
+      "unavoidable_max_error": 0.15135,
+      "witness_x": [
+        4.793,
+        4.839
+      ],
+      "witness_value": [
+        0.2404,
+        0.5431
+      ],
+      "centre_rms_lower_bound": 0.113867150296592,
+      "cantelli_required_rss_sd_nm": [
+        0.9610048009366406,
+        1.5228631329923947
+      ],
+      "omit_range_E": [
+        0.14220000000000002,
+        0.15135
+      ],
+      "short": {
+        "median_gap": 0.26200000000000007,
+        "overlap": [
+          1.401,
+          1.952
+        ],
+        "linear_range": [
+          0.23315714285714295,
+          0.28950000000000004
+        ]
+      },
+      "long": {
+        "median_gap": 0.12040000000000001,
+        "overlap": [
+          4.793,
+          5.067
+        ],
+        "linear_range": [
+          0.08995454545454545,
+          0.2990945945945946
+        ]
+      }
+    },
+    "fb": {
+      "min_gap": 0.0731,
+      "median_gap": 0.1763,
+      "max_gap": 0.2956,
+      "ranges_by_preparation": [
+        [
+          0.3274,
+          0.4273
+        ],
+        [
+          0.0549,
+          0.2579
+        ]
+      ],
+      "min_cross": 0.0746,
+      "max_cross": 0.1813,
+      "n_cross_positive": 35,
+      "unavoidable_max_error": 0.149,
+      "witness_x": [
+        4.793,
+        4.839
+      ],
+      "witness_value": [
+        0.0549,
+        0.3529
+      ],
+      "centre_rms_lower_bound": 0.09055681802971363,
+      "cantelli_required_rss_sd_nm": [
+        1.0181574687043518,
+        1.4602501018989404
+      ],
+      "omit_range_E": [
+        0.12075000000000001,
+        0.149
+      ],
+      "short": {
+        "median_gap": 0.18600000000000003,
+        "overlap": [
+          1.401,
+          1.952
+        ],
+        "linear_range": [
+          0.16586704545454545,
+          0.2405555555555556
+        ]
+      },
+      "long": {
+        "median_gap": 0.08680000000000004,
+        "overlap": [
+          4.793,
+          5.067
+        ],
+        "linear_range": [
+          0.07241818181818183,
+          0.29650810810810807
+        ]
+      }
+    },
+    "fa": {
+      "min_gap": 0.0007000000000000062,
+      "median_gap": 0.01709999999999999,
+      "max_gap": 0.07039999999999999,
+      "ranges_by_preparation": [
+        [
+          0.231,
+          0.2458
+        ],
+        [
+          0.1696,
+          0.2336
+        ]
+      ],
+      "min_cross": -0.002599999999999991,
+      "max_cross": 0.02429999999999999,
+      "n_cross_positive": 33,
+      "unavoidable_max_error": 0.0325,
+      "witness_x": [
+        4.906,
+        4.935
+      ],
+      "witness_value": [
+        0.1709,
+        0.2359
+      ],
+      "centre_rms_lower_bound": 0.01700158080885422,
+      "cantelli_required_rss_sd_nm": [
+        0.0,
+        0.5204699207477774
+      ],
+      "omit_range_E": [
+        0.030350000000000002,
+        0.0325
+      ],
+      "short": {
+        "median_gap": 0.015499999999999986,
+        "overlap": [
+          1.401,
+          1.952
+        ],
+        "linear_range": [
+          0.003307216494845361,
+          0.02634285714285714
+        ]
+      },
+      "long": {
+        "median_gap": 0.04600000000000001,
+        "overlap": [
+          4.793,
+          5.067
+        ],
+        "linear_range": [
+          0.0140639175257731,
+          0.06663125
+        ]
+      }
+    },
+    "rho_dQ_dBeta": 0.9300699300699302,
+    "cross_min_separation_nm": 2.7579999999999996,
+    "robust_min": {
+      "Q": 0.08991381277172444,
+      "fa": 0.001211474738756435,
+      "fb": 0.07156168294515408
+    }
+  }
+}

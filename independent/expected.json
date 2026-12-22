@@ -1,0 +1,18 @@
+{
+  "01_hold_response.csv": "863d2cc7bc78e8949d80e12d3aaa834a3a71f74e68433fba93c96f64ea8a7168",
+  "02_pulse_areas.csv": "6b60ee82c1a206f33738d421bdae90d6c9468481dcd08fab4a141c5e7fc3ac00",
+  "03_noise_curves.csv": "0254c8f3b7a453e6d10858524f8628a7d436a3bee90baf646bfe32b9b509583f",
+  "04_noise_targets.csv": "bf8b5c93d03d19adf3a9eb5c656e0171ee567c83fb47c25a91cf07dee77a798c",
+  "05_monte_carlo_check.csv": "aa60cb8adfc6092be723e1ecd10597f6400674c608ac5de4149a0fed3abc587b",
+  "06_probe_bound.csv": "9118d6419f3c27dd9dad9d60c6baf88d31504c4e04dca4e804b13faae04107b4",
+  "07_force_pair_grid.csv": "514bf3da005f30c28b20e19c1482208e4dc0dff2c19fa0e4843a977562e38681",
+  "08_gain_baseline.csv": "3bbbe0da5bd72eaba8b7bd77b345499a7986b406c9858e3d246bf4e2ca07d28e",
+  "09_feasible_ranges.csv": "bb5b6d342563a0202db8aad7343edef0fcfb207013f23621782f641116a6283b",
+  "10_hold_curves.csv": "8f2add33febcf398f420bf52dd49a690050554a9f0fc990043fbb12e469bf72f",
+  "11_checks.json": "41268427c56a0553a336c9433cd745d506c07651a6b698fc003699cdd16d5081",
+  "12_design_comparison.csv": "683514a830890372f5fc9b0dec9ecd356d24f9af7db74e898fb111928f2012fd",
+  "13_design_force_grid.csv": "c1930a95e998368c77f38cfb7edcc4cd568d4555298ec822789caec35f646268",
+  "14_profile_sensitivity.csv": "4e26f8eea54b5a28bfa2d03c2c0d714fbba29d1bc5eab5c039c9426b6f749d78",
+  "15_fixed_dose_examples.csv": "09c4dc50fcfbd6672a8243e203d0c2ed5c13cd0e0085ef1a6a21e7dcddfa5334",
+  "16_LP_verification.csv": "40487a5c00fa43af034c0a243fc54eeec46bf70326a2ff44b337d076d544a5ce"
+}

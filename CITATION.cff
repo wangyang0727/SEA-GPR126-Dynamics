@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite this software version and the associated article when available. Include the Git commit identifier used for the analysis."
+type: software
+title: "SEA-GPR126-Dynamics: Equilibrium limits and kinetic tuning of force sensing in a model of GPR126"
+version: "1.0.0"
+date-released: "2026-12-22"
+authors:
+  - family-names: Wang
+    given-names: Yang
+    orcid: "https://orcid.org/0000-0002-5504-9800"
+  - family-names: Wang
+    given-names: Yanwei
+    orcid: "https://orcid.org/0009-0001-4725-0248"
+license: MIT
+repository-code: "https://github.com/wangyang0727/SEA-GPR126-Dynamics"
+url: "https://github.com/wangyang0727/SEA-GPR126-Dynamics"
+abstract: "Python analysis of GPR126 SEA structural and free-energy summaries, reversible force-dependent kinetics, cAMP windows and pulse-order predictions. Includes input checksums, expected outputs and an independent numerical check."
+keywords:
+  - GPR126
+  - ADGRG6
+  - mechanotransduction
+  - protein biophysics
+  - force-dependent kinetics
+  - cAMP
+  - reproducibility

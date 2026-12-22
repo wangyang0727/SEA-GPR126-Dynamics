@@ -1,0 +1,18 @@
+{
+  "force_pN": 10,
+  "duration_s": 30,
+  "low": [
+    6,
+    60
+  ],
+  "high": [
+    12,
+    20
+  ],
+  "probe_s": 15,
+  "target_nM": 1,
+  "support_nm": [
+    0.5,
+    10.5
+  ]
+}

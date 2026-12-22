@@ -1,0 +1,67 @@
+document,citation_number,bibtex_key,title_latex,doi,url
+main,1,paavola2014,Type IV collagen is an activating ligand for the adhesion G protein--coupled receptor GPR126,10.1126/scisignal.2005347,https://doi.org/10.1126/scisignal.2005347
+main,2,petersen2015laminin,"The Adhesion GPCR GPR126 Has Distinct, Domain-Dependent Functions in Schwann Cell Development Mediated by Interaction with Laminin-211",10.1016/j.neuron.2014.12.057,https://doi.org/10.1016/j.neuron.2014.12.057
+main,3,mitgau2022,The N Terminus of Adhesion G Protein--Coupled Receptor GPR126/ADGRG6 as Allosteric Force Integrator,10.3389/fcell.2022.873278,https://doi.org/10.3389/fcell.2022.873278
+main,4,leon2020,Structural basis for adhesion G protein-coupled receptor Gpr126 function,10.1038/s41467-019-14040-1,https://doi.org/10.1038/s41467-019-14040-1
+main,5,bandekar2025,The far extracellular CUB domain of the adhesion GPCR ADGRG6/GPR126 is a key regulator of receptor signaling,10.1073/pnas.2409184122,https://doi.org/10.1073/pnas.2409184122
+main,6,cechova2026,Ligand-tuned extracellular domain dynamics are correlated with signaling states in an adhesion GPCR,10.1126/sciadv.aea8715,https://doi.org/10.1126/sciadv.aea8715
+main,7,bell1978,Models for the Specific Adhesion of Cells to Cells,10.1126/science.347575,https://doi.org/10.1126/science.347575
+main,8,evans1997,Dynamic strength of molecular adhesion bonds,10.1016/s0006-3495(97)78802-7,https://doi.org/10.1016/s0006-3495(97)78802-7
+main,9,dudko2008,"Theory, analysis, and interpretation of single-molecule force spectroscopy experiments",10.1073/pnas.0806085105,https://doi.org/10.1073/pnas.0806085105
+main,10,brockwell2003,Pulling geometry defines the mechanical resistance of a $\beta$-sheet protein,10.1038/nsb968,https://doi.org/10.1038/nsb968
+main,11,jagannathan2012sh3,Direct observation of a force-induced switch in the anisotropic mechanical unfolding pathway of a protein,10.1073/pnas.1201800109,https://doi.org/10.1073/pnas.1201800109
+main,12,pierse2017multipath,Distinguishing Signatures of Multipathway Conformational Transitions,10.1103/PhysRevLett.118.088101,https://doi.org/10.1103/PhysRevLett.118.088101
+main,13,guo2020gb1,Hidden Intermediate State and Second Pathway Determining Folding and Unfolding Dynamics of GB1 Protein at Low Forces,10.1103/PhysRevLett.125.198101,https://doi.org/10.1103/PhysRevLett.125.198101
+main,14,best2005,Reaction coordinates and rates from transition paths,10.1073/pnas.0408098102,https://doi.org/10.1073/pnas.0408098102
+main,15,morrison2011,Compaction and Tensile Forces Determine the Accuracy of Folding Landscape Parameters from Single Molecule Pulling Experiments,10.1103/PhysRevLett.106.138102,https://doi.org/10.1103/PhysRevLett.106.138102
+main,16,chodera2011,Splitting probabilities as a test of reaction coordinate choice in single-molecule experiments,10.1103/PhysRevLett.107.098102,https://doi.org/10.1103/PhysRevLett.107.098102
+main,17,splitting2015,Reconstructing folding energy landscapes from splitting probability analysis of single-molecule trajectories,10.1073/pnas.1419490112,https://doi.org/10.1073/pnas.1419490112
+main,18,komorowski2025,Closed-form information capacity of canonical signaling models,10.1038/s42005-025-02425-2,https://doi.org/10.1038/s42005-025-02425-2
+main,19,atilgan2001,Anisotropy of Fluctuation Dynamics of Proteins with an Elastic Network Model,10.1016/S0006-3495(01)76033-X,https://doi.org/10.1016/S0006-3495(01)76033-X
+main,20,eyal2008,Toward a Molecular Understanding of the Anisotropic Response of Proteins to External Forces: Insights from Elastic Network Models,10.1529/biophysj.107.120733,https://doi.org/10.1529/biophysj.107.120733
+main,21,tapiarojo2024,Single-molecule magnetic tweezers to probe the equilibrium dynamics of individual proteins at physiologically relevant forces and timescales,10.1038/s41596-024-00965-5,https://doi.org/10.1038/s41596-024-00965-5
+main,22,neyman1933,On the problem of the most efficient tests of statistical hypotheses,10.1098/rsta.1933.0009,https://doi.org/10.1098/rsta.1933.0009
+main,23,yao2016talin,The mechanical response of talin,10.1038/ncomms11966,https://doi.org/10.1038/ncomms11966
+main,24,yuan2017titinI27,Elasticity of the Transition State Leading to an Unexpected Mechanical Stabilization of Titin Immunoglobulin Domains,10.1002/anie.201700411,https://doi.org/10.1002/anie.201700411
+main,25,barsegov2006,Mapping the energy landscape of biomolecules using single molecule force correlation spectroscopy: theory and applications,10.1529/biophysj.105.075937,https://doi.org/10.1529/biophysj.105.075937
+main,26,owen2023,Size limits the sensitivity of kinetic schemes,10.1038/s41467-023-36705-8,https://doi.org/10.1038/s41467-023-36705-8
+main,27,pelaseyed2013,Unfolding dynamics of the mucin SEA domain probed by force spectroscopy suggest that it acts as a cell-protective device,10.1111/febs.12144,https://doi.org/10.1111/febs.12144
+main,28,jayachandran2025glycosylation,"Domain-specific N-glycosylation of the adhesion G-protein--coupled receptor ADGRG6 N-terminal fragment regulates trafficking, proteolytic processing, and signaling",10.1091/mbc.e25-02-0060,https://doi.org/10.1091/mbc.e25-02-0060
+main,29,liebscher2014,A Tethered Agonist within the Ectodomain Activates the Adhesion G Protein-Coupled Receptors GPR126 and GPR133,10.1016/j.celrep.2014.11.036,https://doi.org/10.1016/j.celrep.2014.11.036
+main,30,fu2023gain,Unveiling Mechanical Activation: GAIN Domain Unfolding and Dissociation in Adhesion GPCRs,10.1021/acs.nanolett.3c01163,https://doi.org/10.1021/acs.nanolett.3c01163
+main,31,zhong2023,Piconewton Forces Mediate GAIN Domain Dissociation of the Latrophilin-3 Adhesion GPCR,10.1021/acs.nanolett.3c03171,https://doi.org/10.1021/acs.nanolett.3c03171
+main,32,zhu2012,Convergence and error estimation in free energy calculations using the weighted histogram analysis method,10.1002/jcc.21989,https://doi.org/10.1002/jcc.21989
+main,33,grossfield2019,Best Practices for Quantification of Uncertainty and Sampling Quality in Molecular Simulations [Article v1.0],10.33011/livecoms.1.1.5067,https://doi.org/10.33011/livecoms.1.1.5067
+main,34,bock2020,Optical Mapping of cAMP Signaling at the Nanometer Scale,10.1016/j.cell.2020.07.035,https://doi.org/10.1016/j.cell.2020.07.035
+main,35,huang2017charmm36m,CHARMM36m: an improved force field for folded and intrinsically disordered proteins,10.1038/nmeth.4067,https://doi.org/10.1038/nmeth.4067
+main,36,jorgensen1983water,Comparison of simple potential functions for simulating liquid water,10.1063/1.445869,https://doi.org/10.1063/1.445869
+main,37,darden1993pme,Particle mesh Ewald: An $N\log(N)$ method for Ewald sums in large systems,10.1063/1.464397,https://doi.org/10.1063/1.464397
+main,38,hess1997lincs,LINCS: A linear constraint solver for molecular simulations,10.1002/(SICI)1096-987X(199709)18:12<1463::AID-JCC4>3.0.CO;2-H,https://doi.org/10.1002/(SICI)1096-987X(199709)18:12<1463::AID-JCC4>3.0.CO;2-H
+main,39,abraham2015gromacs,GROMACS: High performance molecular simulations through multi-level parallelism from laptops to supercomputers,10.1016/j.softx.2015.06.001,https://doi.org/10.1016/j.softx.2015.06.001
+main,40,torrie1977umbrella,Nonphysical sampling distributions in Monte Carlo free-energy estimation: Umbrella sampling,10.1016/0021-9991(77)90121-8,https://doi.org/10.1016/0021-9991(77)90121-8
+main,41,kumar1992wham,The weighted histogram analysis method for free-energy calculations on biomolecules. I. The method,10.1002/jcc.540130812,https://doi.org/10.1002/jcc.540130812
+main,42,hub2010wham,g\_wham---A free weighted histogram analysis implementation including robust error and autocorrelation estimates,10.1021/ct100494z,https://doi.org/10.1021/ct100494z
+main,43,tesmer1997,Crystal structure of the catalytic domains of adenylyl cyclase in a complex with G$_{s\alpha}{\cdot}$GTP$\gamma$S,10.1126/science.278.5345.1907,https://doi.org/10.1126/science.278.5345.1907
+main,44,hein2006,G$_s$ activation is time-limiting in initiating receptor-mediated signaling,10.1074/jbc.m606713200,https://doi.org/10.1074/jbc.m606713200
+main,45,wang2022,Luciferase-based GloSensor cAMP assay: Temperature optimization and application to cell-based kinetic studies,10.1016/j.ymeth.2021.10.009,https://doi.org/10.1016/j.ymeth.2021.10.009
+main,46,polackwich2015fluctuations,Traction force and tension fluctuations in growing axons,10.3389/fncel.2015.00417,https://doi.org/10.3389/fncel.2015.00417
+supplement,1,atilgan2001,Anisotropy of Fluctuation Dynamics of Proteins with an Elastic Network Model,10.1016/S0006-3495(01)76033-X,https://doi.org/10.1016/S0006-3495(01)76033-X
+supplement,2,eyal2008,Toward a Molecular Understanding of the Anisotropic Response of Proteins to External Forces: Insights from Elastic Network Models,10.1529/biophysj.107.120733,https://doi.org/10.1529/biophysj.107.120733
+supplement,3,leon2020,Structural basis for adhesion G protein-coupled receptor Gpr126 function,10.1038/s41467-019-14040-1,https://doi.org/10.1038/s41467-019-14040-1
+supplement,4,hub2010wham,g\_wham---A free weighted histogram analysis implementation including robust error and autocorrelation estimates,10.1021/ct100494z,https://doi.org/10.1021/ct100494z
+supplement,5,zhu2012,Convergence and error estimation in free energy calculations using the weighted histogram analysis method,10.1002/jcc.21989,https://doi.org/10.1002/jcc.21989
+supplement,6,grossfield2019,Best Practices for Quantification of Uncertainty and Sampling Quality in Molecular Simulations [Article v1.0],10.33011/livecoms.1.1.5067,https://doi.org/10.33011/livecoms.1.1.5067
+supplement,7,feddersen2026,Umbrella Sampling Workflows for Fast-Converging PMF Calculations without Artificial WHAM Constraints,10.1021/acs.jctc.6c00246,https://doi.org/10.1021/acs.jctc.6c00246
+supplement,8,barducci2008metadynamics,Well-Tempered Metadynamics: A Smoothly Converging and Tunable Free-Energy Method,10.1103/PhysRevLett.100.020603,https://doi.org/10.1103/PhysRevLett.100.020603
+supplement,9,tribello2014plumed,PLUMED 2: New feathers for an old bird,10.1016/j.cpc.2013.09.018,https://doi.org/10.1016/j.cpc.2013.09.018
+supplement,10,tiwary2015reweighting,A Time-Independent Free Energy Estimator for Metadynamics,10.1021/jp504920s,https://doi.org/10.1021/jp504920s
+supplement,11,nishiyama2022,On relations between tight bounds for symmetric $f$-divergences and binary divergences,10.48550/arXiv.2210.09571,https://doi.org/10.48550/arXiv.2210.09571
+supplement,12,neyman1933,On the problem of the most efficient tests of statistical hypotheses,10.1098/rsta.1933.0009,https://doi.org/10.1098/rsta.1933.0009
+supplement,13,tesmer1997,Crystal structure of the catalytic domains of adenylyl cyclase in a complex with G$_{s\alpha}{\cdot}$GTP$\gamma$S,10.1126/science.278.5345.1907,https://doi.org/10.1126/science.278.5345.1907
+supplement,14,hein2006,G$_s$ activation is time-limiting in initiating receptor-mediated signaling,10.1074/jbc.m606713200,https://doi.org/10.1074/jbc.m606713200
+supplement,15,wang2022,Luciferase-based GloSensor cAMP assay: Temperature optimization and application to cell-based kinetic studies,10.1016/j.ymeth.2021.10.009,https://doi.org/10.1016/j.ymeth.2021.10.009
+supplement,16,bell1978,Models for the Specific Adhesion of Cells to Cells,10.1126/science.347575,https://doi.org/10.1126/science.347575
+supplement,17,yao2016talin,The mechanical response of talin,10.1038/ncomms11966,https://doi.org/10.1038/ncomms11966
+supplement,18,yuan2017titinI27,Elasticity of the Transition State Leading to an Unexpected Mechanical Stabilization of Titin Immunoglobulin Domains,10.1002/anie.201700411,https://doi.org/10.1002/anie.201700411
+supplement,19,polackwich2015fluctuations,Traction force and tension fluctuations in growing axons,10.3389/fncel.2015.00417,https://doi.org/10.3389/fncel.2015.00417
+supplement,20,bock2020,Optical Mapping of cAMP Signaling at the Nanometer Scale,10.1016/j.cell.2020.07.035,https://doi.org/10.1016/j.cell.2020.07.035
